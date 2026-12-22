@@ -38,8 +38,9 @@
   --bronze: #d97a3a;
   --line: rgba(0, 245, 255, 0.18);
   --line-2: rgba(255, 255, 255, 0.06);
-  --pixel: var(--font-press-start), "Press Start 2P", system-ui, monospace;
-  --mono: var(--font-jetbrains), var(--font-courier-prime), "Courier New", monospace;
+  /* Nombres literales: las variables de next/font añaden un fallback escalado que agranda glifos como ▲ y ≡. */
+  --pixel: "Press Start 2P", system-ui, monospace;
+  --mono: "JetBrains Mono", "Courier Prime", "Courier New", monospace;
 }
 
 * { box-sizing: border-box; }
