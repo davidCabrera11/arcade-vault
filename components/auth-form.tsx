@@ -15,12 +15,12 @@ export function AuthForm() {
   const submit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     login(user.trim() || "PLAYER1");
-    router.push("/");
+    router.push("/juegos");
   };
 
   const guest = () => {
     logout();
-    router.push("/");
+    router.push("/juegos");
   };
 
   return (

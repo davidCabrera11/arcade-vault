@@ -171,7 +171,7 @@ export function GamePlayer({
               <button type="button" className="btn" onClick={restart}>
                 JUGAR DE NUEVO
               </button>
-              <Link href="/" className="btn magenta">
+              <Link href="/juegos" className="btn magenta">
                 VOLVER AL VAULT
               </Link>
             </div>
