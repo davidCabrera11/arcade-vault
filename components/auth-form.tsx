@@ -4,10 +4,12 @@ import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { useSession } from "@/components/session-provider";
 
-export function AuthForm() {
+export type AuthTab = "in" | "up";
+
+export function AuthForm({ initialTab }: { initialTab: AuthTab }) {
   const router = useRouter();
   const { login, logout } = useSession();
-  const [tab, setTab] = useState<"in" | "up">("in");
+  const [tab, setTab] = useState<AuthTab>(initialTab);
   const [user, setUser] = useState("");
   const [pass, setPass] = useState("");
   const [email, setEmail] = useState("");
@@ -15,12 +17,12 @@ export function AuthForm() {
   const submit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     login(user.trim() || "PLAYER1");
-    router.push("/");
+    router.push("/juegos");
   };
 
   const guest = () => {
     logout();
-    router.push("/");
+    router.push("/juegos");
   };
 
   return (
