@@ -24,7 +24,7 @@ export function Pricing() {
           <Link
             href="/login?tab=crear"
             className="btn xl pulse"
-            style={{ width: "100%" }}
+            style={{ width: "100%", textAlign: "center" }}
           >
             EMPEZAR GRATIS →
           </Link>
