@@ -1,6 +1,6 @@
 # SPEC 02 — Landing de inicio y navegación actualizada
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** SPEC 01
 > **Date:** 2026-12-22
 > **Objective:** Portar la landing de `references/templates/home-about/home.jsx` a la ruta `/`, mover la biblioteca a `/juegos` y actualizar la navegación.
